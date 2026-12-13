@@ -1,0 +1,12 @@
+Model,CV_RMSE,MAE,RMSE,R2
+Persistence baseline,,27.836,38.875,0.709
+Ridge (default),,25.132,34.057,0.777
+Ridge (tuned),45.182,25.101,34.02,0.777
+SVR (default),,34.589,48.209,0.553
+SVR (tuned),47.143,24.365,33.19,0.788
+Random Forest (default),,24.563,33.736,0.781
+Random Forest (tuned),45.89,24.23,33.271,0.787
+Gradient Boosting (default),,24.926,34.112,0.776
+Gradient Boosting (tuned),47.1,25.141,34.192,0.775
+XGBoost (default),,26.326,36.135,0.749
+XGBoost (tuned),45.997,25.229,34.456,0.772
